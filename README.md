@@ -18,7 +18,7 @@ The **Zalo Number Checker API** accepts a text file of phone numbers, creates an
 | Product code | `zalo` |
 | Input | Text file, one phone per line |
 | Processing mode | Asynchronous bulk task |
-| Minimum upload | 1 identifiers |
+| Minimum upload | 1 identifier |
 | Maximum upload | 10,000,000 identifiers |
 | Export fields | `number`, `activated` |
 
@@ -87,10 +87,14 @@ See the [NumberChecker pricing page](https://numberchecker.ai/pricing). This rep
 
 NumberChecker is not affiliated with the third-party service named by this product family. Use this API only for authorized processing and comply with applicable privacy laws and platform terms.
 
-*Last reviewed: 2026-10-30 · Maintained by NumberChecker.*
+*Documentation updated: 2026-12-14 · Maintained by NumberChecker.*
 
 
-## Upload and billing limits verified 2026-10-30
+## Result retention
+
+Download results within 60 days of task creation. After expiry the status query returns HTTP 410 (`task_expired`) without a download link.
+
+## Upload and billing limits
 
 | Task type | Minimum upload | Maximum upload | Minimum billable quantity |
 | --- | ---: | ---: | ---: |

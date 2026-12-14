@@ -87,6 +87,8 @@ paths:
           description: Invalid API key
         '404':
           description: Task not found
+        '410':
+          description: Task expired (task_expired) 60 days after creation. No download link is returned.
         '500':
           description: Internal server error
   /v1/balance:

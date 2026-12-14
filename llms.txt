@@ -30,10 +30,14 @@
 - Never expose an API key in production browser code.
 - Process only identifiers you are authorized to verify.
 
-Last reviewed: 2026-10-30.
+Documentation updated: 2026-12-14.
 
 
-## Upload and billing limits verified 2026-10-30
+## Result retention
+
+Download results within 60 days of task creation. After expiry the status query returns HTTP 410 (`task_expired`) without a download link.
+
+## Upload and billing limits
 
 | Task type | Minimum upload | Maximum upload | Minimum billable quantity |
 | --- | ---: | ---: | ---: |
